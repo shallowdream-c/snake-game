@@ -1,0 +1,18 @@
+# Windows 生成的文件
+*.exe
+*.obj
+*.ilk
+*.pdb
+*.idb
+Debug/
+Release/
+*.user
+*.suo
+
+# 游戏数据文件（不要上传到 GitHub）
+users.txt
+score.txt
+
+# 其他
+.DS_Store
+Thumbs.db
